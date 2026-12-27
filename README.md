@@ -1,16 +1,11 @@
 # Hi, I'm Ernesto 👋
 
-I'm a Senior DevSecOps Engineer, computer science teacher and open-source contributor based in the Canary Islands 🇮🇨.
+I'm a Senior DevSecOps Engineer and IT teacher based in the Canary Islands 🇮🇨.
 
-I build tools that make software easier to deploy, safer to run and more accessible to educators and developers.
+- 💬 Ask me about zombies.
+- 📫 [ernesto.es](https://ernesto.es)
 
-- 🔭 I'm exploring how to run PHP applications in the browser with WebAssembly and isolate untrusted educational content.
-- 🐳 I like small Docker images and simple infrastructure.
-- 🧪 I use mutation testing to check my tests and reproducible benchmarks to measure performance.
-- 💬 Ask me about PHP, Linux, Moodle, open source or zombies.
-- 🌍 [ernesto.es](https://ernesto.es)
-
-## Projects I build and contribute to
+## Things I'm building
 
 ### 🧪 WebAssembly & browser playgrounds
 
