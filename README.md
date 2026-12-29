@@ -9,7 +9,7 @@ I'm a Senior DevSecOps Engineer and IT teacher based in the Canary Islands 🇮�
 
 ### 🧪 WebAssembly & browser playgrounds
 
-- [**mysql-shim**](https://github.com/erseco/mysql-shim) — MySQL compatibility layer backed by SQLite for PHP applications running in WebAssembly.
+- [**mysql-sqlite-bridge**](https://github.com/erseco/mysql-sqlite-bridge) — run PHP applications written for MySQL on a SQLite file, fast, on a server or in WebAssembly.
 - [**moodle-playground**](https://github.com/ateeducacion/moodle-playground) — Moodle in the browser with WebAssembly.
 - [**nextcloud-playground**](https://github.com/ateeducacion/nextcloud-playground) — run a full Nextcloud instance in your browser.
 - [**omeka-s-playground**](https://github.com/ateeducacion/omeka-s-playground) — Omeka S in the browser with WebAssembly.
